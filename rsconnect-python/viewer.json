@@ -1,0 +1,12 @@
+{
+    "https://posit-connect.prod.netflix.net:7004": {
+        "server_url": "https://posit-connect.prod.netflix.net:7004",
+        "filename": "/Users/sspalding/prj/diff-tours/viewer",
+        "app_url": "https://posit-connect.prod.netflix.net/content/215de5aa-8d94-401c-b0de-f38df636b3a3/",
+        "app_id": "5894",
+        "app_guid": "215de5aa-8d94-401c-b0de-f38df636b3a3",
+        "title": "Diff Tour Viewer",
+        "app_mode": "static",
+        "app_store_version": 1
+    }
+}
